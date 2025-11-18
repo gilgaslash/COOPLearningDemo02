@@ -13,7 +13,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.cooplearningdemon02.ui.theme.COOPLearningDemon02Theme
 import kotlinx.coroutines.delay
-import kotlin.time.Duration.Companion.minutes // New import for easy time calculation
+import kotlin.time.Duration.Companion.minutes
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

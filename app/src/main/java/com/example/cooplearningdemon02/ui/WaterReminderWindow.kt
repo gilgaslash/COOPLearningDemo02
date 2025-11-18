@@ -10,7 +10,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import kotlin.time.Duration.Companion.minutes
-import kotlin.time.Duration.Companion.seconds // <-- ADDED: Need this for simple second calculation
+import kotlin.time.Duration.Companion.seconds
 
 /**
  * This composable function displays the UI for the water reminder.
